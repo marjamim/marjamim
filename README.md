@@ -20,3 +20,11 @@ At TOTVS, salespeople often needed a designer’s help to turn a complex offerin
 A salesperson could choose the slides that fit the customer, replace the prompts with the details of the deal and build a proposal independently. Our Business Design team kept the library current as products and messaging changed.
 
 [Explore the TOTVS slide library on The Strategic Idea →](https://thestrategicidea.com/blog/visual-resources-corporate-accelerator#what-was-inside-the-deck)
+
+## Cogny · A sales deck for international sports clients
+
+I designed an English-language presentation for Cogny’s sales team to use with prospective clients in the sports industry outside Brazil. The slide below brings three questions into one view: Where does Cogny operate? Who has it worked with? What results can it show? An office map, client logos and key figures gave the team concrete examples to discuss in a first meeting.
+
+[![Slide from Cogny’s English-language sales deck showing its office locations, client logos and key figures](https://thestrategicidea.com/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fcogny-institutional.png%3F2026-09-25T15%253A06%253A26.104Z&w=3840&q=80)](https://thestrategicidea.com/blog/visual-resources-corporate-accelerator#the-same-principle-in-other-contexts)
+
+[See the Cogny presentation on The Strategic Idea →](https://thestrategicidea.com/blog/visual-resources-corporate-accelerator#the-same-principle-in-other-contexts)
