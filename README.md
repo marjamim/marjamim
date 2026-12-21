@@ -46,3 +46,13 @@ At Fidela, we wanted to show how a first contact could eventually lead to a refe
 [![Fidela presentation slide showing the customer journey from lead capture to referral alongside a brain illustration](https://thestrategicidea.com/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Ffidela-brand-loyalty.png%3F2026-09-25T15%253A06%253A26.084Z&w=3840&q=80)](https://thestrategicidea.com/blog/visual-resources-corporate-accelerator#the-same-principle-in-other-contexts)
 
 [See the Fidela slide on The Strategic Idea →](https://thestrategicidea.com/blog/visual-resources-corporate-accelerator#the-same-principle-in-other-contexts)
+
+## UpFlux · Launching conversational AI across three markets
+
+I led the launch narrative for UpFlux’s conversational AI across three markets: procurement, hospitals and health insurance. We faced a practical question: what would each buyer need to understand before taking the product to their leadership?
+
+We drew on buyer interviews and recorded sales calls to decide which concerns each version of the pitch should address first. Procurement teams had their own version, and we developed separate messages for hospital and health insurance buyers. We carried those choices into the executive presentations and launch event, then gave sales a modular deck they could adapt for the next conversation.
+
+[![Editorial illustration from The Work Before the Slide, showing research notes becoming a decision path](https://thestrategicidea.com/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fog-default.webp%3F2026-09-10T16%253A41%253A48.325Z&w=3840&q=100)](https://thestrategicidea.com/blog/the-work-before-the-slide)
+
+[Read about the approach behind the messaging in *The Work Before the Slide* →](https://thestrategicidea.com/blog/the-work-before-the-slide)
