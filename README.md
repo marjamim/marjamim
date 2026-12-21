@@ -56,3 +56,15 @@ We drew on buyer interviews and recorded sales calls to decide which concerns ea
 [![Editorial illustration from The Work Before the Slide, showing research notes becoming a decision path](https://thestrategicidea.com/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fog-default.webp%3F2026-09-10T16%253A41%253A48.325Z&w=3840&q=100)](https://thestrategicidea.com/blog/the-work-before-the-slide)
 
 [Read about the approach behind the messaging in *The Work Before the Slide* →](https://thestrategicidea.com/blog/the-work-before-the-slide)
+
+## UpFlux · Directing a procurement campaign across three formats
+
+I led two designers on the campaign for UpFlux’s procurement report at the 2025 Fórum de Compras. My role was to guide how the team told the same story in three settings: a social feed, a landing page and the event floor.
+
+For social, we distilled the campaign into cards that someone could grasp while scrolling. The landing page gave us room to introduce the report and explain why a procurement professional would want to read it. For the event’s LED display, we translated the idea into motion graphics that attendees could follow as they walked past.
+
+![Format study illustrating a social card, a landing page and an animated LED display](https://raw.githubusercontent.com/marjamim/marjamim/main/assets/upflux-procurement-formats.svg)
+
+*Format study illustrating the three deliverables.*
+
+[Read about my approach to adapting a narrative across formats on The Strategic Idea →](https://thestrategicidea.com/blog/the-work-before-the-slide)
