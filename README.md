@@ -38,3 +38,11 @@ The simulated shop owner wanted to know what would happen to unsold stock and wh
 [![How the consignment pitch changed from commission per sale to upfront cost and a shared sales record](https://raw.githubusercontent.com/marjamim/marjamim/main/assets/rotina-kraft-reseller-pitch.svg)](https://thestrategicidea.com/blog/the-simulated-retailer)
 
 [Read the simulated retailer case study on The Strategic Idea →](https://thestrategicidea.com/blog/the-simulated-retailer)
+
+## Fidela · Explaining customer loyalty in one slide
+
+At Fidela, we wanted to show how a first contact could eventually lead to a referral. I turned the customer loyalty cycle into a single visual for our presentation. The audience could follow a lead as it became a sales opportunity and then a customer, and see how the relationship continued after the first sale through retention, upselling and referrals.
+
+[![Fidela presentation slide showing the customer journey from lead capture to referral alongside a brain illustration](https://thestrategicidea.com/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Ffidela-brand-loyalty.png%3F2026-09-25T15%253A06%253A26.084Z&w=3840&q=80)](https://thestrategicidea.com/blog/visual-resources-corporate-accelerator#the-same-principle-in-other-contexts)
+
+[See the Fidela slide on The Strategic Idea →](https://thestrategicidea.com/blog/visual-resources-corporate-accelerator#the-same-principle-in-other-contexts)
