@@ -10,3 +10,13 @@ At UpFlux, we had a reference deck that showed what a good presentation looked l
 A teammate could ask for a first draft and get slides with a clear hierarchy and the UpFlux visual identity already in place. That gave designers more time for the part that changed with every pitch: finding the image or comparison that would make the argument click.
 
 [Read the UpFlux story on The Strategic Idea →](https://thestrategicidea.com/blog/visual-resources-corporate-accelerator#and-now-with-ai)
+
+## TOTVS · A self-service slide library for sales teams
+
+[![Opening slide of the TOTVS Business Design library, titled “Recursos Visuais”](https://thestrategicidea.com/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Ftotvs-gif-frame-000.jpg%3F2026-09-25T15%253A06%253A25.598Z&w=3840&q=80)](https://thestrategicidea.com/blog/visual-resources-corporate-accelerator#what-was-inside-the-deck)
+
+At TOTVS, salespeople often needed a designer’s help to turn a complex offering into a customer proposal. I designed a slide library around the way they prepared for a pitch. A clickable index let them jump straight to a solution overview, a customer case or a proposal template. Each slide included writing cues where the final copy would go.
+
+A salesperson could choose the slides that fit the customer, replace the prompts with the details of the deal and build a proposal independently. Our Business Design team kept the library current as products and messaging changed.
+
+[Explore the TOTVS slide library on The Strategic Idea →](https://thestrategicidea.com/blog/visual-resources-corporate-accelerator#what-was-inside-the-deck)
