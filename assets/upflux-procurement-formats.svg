@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 318" width="960" height="318" role="img" aria-labelledby="title">
+<title id="title">Campaign format study: a social card, a landing page and a motion sequence for an event LED display</title>
+<rect width="960" height="318" fill="#142332" rx="12"/>
+<g font-family="Arial,sans-serif" fill="#f0f7fa"><text x="42" y="46" font-size="20" letter-spacing="2">PROCUREMENT REPORT  /  FORMAT STUDY</text>
+<g fill="none" stroke="#98b8cb" stroke-width="2"><rect x="44" y="75" width="140" height="140" rx="6"/><rect x="299" y="75" width="206" height="140" rx="6"/><rect x="624" y="75" width="282" height="140" rx="6"/></g>
+<g fill="#76dfcf"><circle cx="147" cy="113" r="20"/><circle cx="469" cy="113" r="20"/><circle cx="679" cy="145" r="15" opacity=".32"/><circle cx="747" cy="145" r="27" opacity=".64"/><circle cx="837" cy="145" r="46"/></g>
+<path d="M60 169h78m-78 15h54M316 116h90m-90 15h65M316 161h168m-168 14h140" stroke="#e2eef3" stroke-width="5"/><rect x="316" y="189" width="50" height="9" fill="#76dfcf"/>
+<g font-size="23" font-weight="bold"><text x="44" y="257">Social cards</text><text x="299" y="257">Landing page</text><text x="624" y="257">Event LED display</text></g>
+<g fill="#bfd2dc" font-size="17"><text x="44" y="285">A message at a glance</text><text x="299" y="285">Space for the report’s story</text><text x="624" y="285">A sequence in motion</text></g></g></svg>
