@@ -28,3 +28,13 @@ I designed an English-language presentation for Cogny’s sales team to use with
 [![Slide from Cogny’s English-language sales deck showing its office locations, client logos and key figures](https://thestrategicidea.com/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fcogny-institutional.png%3F2026-09-25T15%253A06%253A26.104Z&w=3840&q=80)](https://thestrategicidea.com/blog/visual-resources-corporate-accelerator#the-same-principle-in-other-contexts)
 
 [See the Cogny presentation on The Strategic Idea →](https://thestrategicidea.com/blog/visual-resources-corporate-accelerator#the-same-principle-in-other-contexts)
+
+## Rotina Kraft · Testing a reseller pitch with an AI retailer
+
+We thought the best reason for a shop to carry our 3D-printed gifts on consignment was the percentage it would earn. I used Claude to test that assumption before asking real shop owners for their time. One agent interviewed a simulated retailer modeled on two existing partners. Across four rounds, we tested the pitch and revised a mobile prototype.
+
+The simulated shop owner wanted to know what would happen to unsold stock and whose numbers would count on settlement day. We rewrote the pitch around two things we could show: a shop could start without buying inventory, and both sides could see the same sales record. Those changes gave us a prototype and specific questions to take to real retailers.
+
+[![How the consignment pitch changed from commission per sale to upfront cost and a shared sales record](https://raw.githubusercontent.com/marjamim/marjamim/main/assets/rotina-kraft-reseller-pitch.svg)](https://thestrategicidea.com/blog/the-simulated-retailer)
+
+[Read the simulated retailer case study on The Strategic Idea →](https://thestrategicidea.com/blog/the-simulated-retailer)
