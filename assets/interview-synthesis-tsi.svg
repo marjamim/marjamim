@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-labelledby="title desc">
+<title id="title">From interviews to a research report in two days</title>
+<desc id="desc">At UpFlux, custom GPTs helped the team synthesize interviews and draft reports. Turnaround went from about one workweek to two days.</desc>
+<defs>
+<radialGradient id="ambient"><stop stop-color="#32382b"/><stop offset="1" stop-color="#10110f"/></radialGradient>
+<linearGradient id="glass" x2=".9" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e9f1d9" stop-opacity=".65"/><stop offset=".18" stop-color="#676d60" stop-opacity=".18"/><stop offset=".7" stop-color="#12150f" stop-opacity=".8"/><stop offset="1" stop-color="#a6c966" stop-opacity=".5"/></linearGradient>
+<linearGradient id="rim"><stop stop-color="#687257"/><stop offset=".45" stop-color="#f8ffeb"/><stop offset=".78" stop-color="#6a775a"/><stop offset="1" stop-color="#b1d876"/></linearGradient>
+<style>.small{font:600 13px Arial,sans-serif;letter-spacing:2px}.copy{font:21px Arial,sans-serif}.head{font:900 65px Impact,'Arial Narrow',sans-serif}.card{fill:url(#glass);stroke:url(#rim);stroke-width:1.4}.flow{stroke-dasharray:5 10;animation:run 3s linear 2}@keyframes run{to{stroke-dashoffset:-75}}@media(prefers-reduced-motion:reduce){.flow{animation:none}}</style>
+</defs>
+<rect width="1000" height="470" fill="#10110f"/><ellipse cx="740" cy="216" rx="260" ry="205" fill="url(#ambient)"/>
+<g fill="#acd471" class="small"><text x="44" y="47">FIELD NOTES · UPFLUX</text></g>
+<g class="head" fill="#f4f2ea"><text x="42" y="129" textLength="438" lengthAdjust="spacingAndGlyphs">FROM INTERVIEWS</text><text x="42" y="197" textLength="350" lengthAdjust="spacingAndGlyphs">TO A REPORT</text></g>
+<text x="46" y="252" class="copy" fill="#b8b9af">Previously about one workweek</text>
+<text x="42" y="337" class="head" fill="#b2da74" textLength="260" lengthAdjust="spacingAndGlyphs">TWO DAYS</text>
+<text x="46" y="376" class="copy" fill="#e2e0d7">With custom GPTs for interview synthesis</text>
+<g transform="translate(536 120) rotate(-12 82 85)"><rect width="145" height="156" rx="7" class="card"/><g stroke="#aeb8a0" stroke-width="3"><path d="M15 35h61"/>
+<path d="M15 45h108"/>
+<path d="M15 55h88"/>
+<path d="M15 65h102"/>
+<path d="M15 75h68"/>
+<path d="M15 85h92"/>
+<path d="M15 95h73"/></g></g>
+<g transform="translate(570 132) rotate(-5 76 90)"><rect width="144" height="163" rx="7" class="card"/><g stroke="#adb6a0" stroke-width="3"><path d="M18 41h69"/>
+<path d="M18 51h107"/>
+<path d="M18 61h90"/>
+<path d="M18 71h83"/>
+<path d="M18 81h106"/>
+<path d="M18 91h70"/>
+<path d="M18 101h93"/>
+<path d="M18 111h64"/></g></g>
+<path d="M665 214Q754 178 821 215" stroke="#b2da74" fill="none" stroke-width="2.5" class="flow"/>
+<g transform="translate(794 111) rotate(5 73 100)"><rect x="7" y="8" width="143" height="184" rx="7" fill="#32392d"/><rect width="143" height="184" rx="7" class="card"/><rect x="18" y="21" width="35" height="6" fill="#b2da74"/><g stroke="#e1e3d7" stroke-width="3"><path d="M18 48h90"/>
+<path d="M18 58h63"/>
+<path d="M18 68h103"/>
+<path d="M18 78h82"/></g><path d="M18 148l27-19 23 6 39-36" fill="none" stroke="#b2da74" stroke-width="3"/></g>
+<path d="M44 414H956" stroke="#404139"/><g font-family="Arial,sans-serif" font-size="15"><text x="44" y="445" fill="#e3e2d9">Marja Amim</text><text x="143" y="445" fill="#a0a197">· Strategic Design</text><text x="956" y="445" text-anchor="end" font-weight="900" fill="#f5f3e9">THE STRATEGIC <tspan fill="#b2da74">IDEA</tspan></text></g></svg>
