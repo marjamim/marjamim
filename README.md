@@ -79,6 +79,6 @@ Preparing a sales presentation at UpFlux used to take one to two weeks. We used 
 
 The profiles helped the sales team identify the decision a buyer faced. The modular deck let them choose and arrange the sections that spoke to that decision. **Presentation prep fell from one to two weeks to about three days.**
 
-![Buyer interviews and recorded sales calls informed decision profiles and reusable pitch sections, reducing presentation prep from one to two weeks to about three days.](https://raw.githubusercontent.com/marjamim/marjamim/main/assets/upflux-modular-pitch.svg)
+![Buyer interviews and recorded sales calls informed decision profiles and reusable pitch sections, reducing presentation prep from one to two weeks to about three days.](https://raw.githubusercontent.com/marjamim/marjamim/main/assets/modular-pitch-tsi.svg)
 
 [Read how buyer research shapes my messaging in *The Work Before the Slide* →](https://thestrategicidea.com/blog/the-work-before-the-slide)
