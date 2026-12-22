@@ -82,3 +82,13 @@ The profiles helped the sales team identify the decision a buyer faced. The modu
 ![Buyer interviews and recorded sales calls informed decision profiles and reusable pitch sections, reducing presentation prep from one to two weeks to about three days.](https://raw.githubusercontent.com/marjamim/marjamim/main/assets/modular-pitch-tsi.svg)
 
 [Read how buyer research shapes my messaging in *The Work Before the Slide* →](https://thestrategicidea.com/blog/the-work-before-the-slide)
+
+## The Strategic Idea · Designing an editorial workflow with AI
+
+For my own publication, I wanted to be able to trace an editorial decision back to its source. I designed a workflow around that question. Notion holds the source material, Codex helps me work through it, n8n coordinates the steps, and Magnific supports visual exploration.
+
+I used dry runs with sample material to test the handoffs before connecting the workflow to production. During the pilot, I review the evidence, decide which details are appropriate to share and publish each piece manually.
+
+[![The Strategic Idea editorial artwork](https://thestrategicidea.com/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fog-default.webp%3F2026-09-10T16%253A41%253A48.325Z&w=3840&q=100)](https://thestrategicidea.com/blog/the-work-before-the-slide#ai-changes-the-pace-not-the-responsibility)
+
+[Read about the editorial pilot in *The Work Before the Slide* →](https://thestrategicidea.com/blog/the-work-before-the-slide#ai-changes-the-pace-not-the-responsibility)
