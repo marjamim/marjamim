@@ -68,3 +68,11 @@ For social, we distilled the campaign into cards that someone could grasp while 
 *Format study illustrating the three deliverables.*
 
 [Read about my approach to adapting a narrative across formats on The Strategic Idea →](https://thestrategicidea.com/blog/the-work-before-the-slide)
+
+## UpFlux · From interview to research report in two days
+
+At UpFlux, delivering a research report used to take about a workweek. I built custom GPTs to help our team analyze interview material, pull together findings across conversations and draft the report. With those tools in place, **we brought report turnaround down to two days**.
+
+![UpFlux interview reporting workflow and turnaround, from about one workweek to two days](https://raw.githubusercontent.com/marjamim/marjamim/main/assets/upflux-interview-reports.svg)
+
+[Read about my approach to AI-assisted research in *The Work Before the Slide* →](https://thestrategicidea.com/blog/the-work-before-the-slide)
