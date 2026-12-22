@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="508" viewBox="0 0 1100 508" role="img" aria-labelledby="title desc">
+<title id="title">How buyer interviews became a modular sales pitch</title>
+<desc id="desc">At UpFlux, interviews and recorded sales calls informed buyer decision profiles. Sales teams selected reusable pitch sections for each buyer. Presentation preparation fell from one to two weeks to about three days.</desc>
+<defs>
+  <radialGradient id="light"><stop stop-color="#344126"/><stop offset="1" stop-color="#11120f"/></radialGradient>
+  <linearGradient id="pane" x2="1" y2="1"><stop stop-color="#dae7c6" stop-opacity=".31"/><stop offset=".31" stop-color="#5b6451" stop-opacity=".37"/><stop offset=".72" stop-color="#242820" stop-opacity=".94"/><stop offset="1" stop-color="#70874f" stop-opacity=".65"/></linearGradient>
+  <linearGradient id="rim"><stop stop-color="#939d86"/><stop offset=".3" stop-color="#e4eadb"/><stop offset=".7" stop-color="#626b58"/><stop offset="1" stop-color="#b3da71"/></linearGradient>
+  <style>
+  text{font-family:Arial,Helvetica,sans-serif}.display{font-family:Impact,'Arial Narrow',sans-serif;font-weight:900}.panel{fill:url(#pane);stroke:url(#rim);stroke-width:1.4}.wire{fill:none;stroke:#92a276;stroke-width:1.5}.spark{fill:#c0e984;opacity:0}.travelA{animation:a 6s linear infinite}.travelB{animation:b 6s linear infinite}.deck{animation:assemble 6s ease-in-out infinite}
+  @keyframes a{0%,8%{opacity:0;transform:translateX(0)}12%{opacity:1}32%{opacity:1;transform:translateX(100px)}37%,100%{opacity:0;transform:translateX(100px)}}
+  @keyframes b{0%,36%{opacity:0;transform:translateX(0)}40%{opacity:1}60%{opacity:1;transform:translateX(100px)}65%,100%{opacity:0;transform:translateX(100px)}}
+  @keyframes assemble{0%,49%,100%{transform:translate(9px,-8px)}68%,90%{transform:translate(0,0)}}
+  @media(prefers-reduced-motion:reduce){.spark,.deck{animation:none}}
+  </style>
+</defs>
+<rect width="1100" height="508" fill="#11120f"/><ellipse cx="561" cy="222" rx="505" ry="160" fill="url(#light)"/>
+<text x="43" y="39" font-size="14" font-weight="bold" letter-spacing="2.4" fill="#b4da74">STRATEGIC DESIGN  /  UPFLUX</text>
+<text x="40" y="105" class="display" font-size="59" textLength="900" lengthAdjust="spacingAndGlyphs" fill="#f6f4ea">FROM BUYER INTERVIEWS TO A MODULAR PITCH</text>
+<path d="M43 132H1057" stroke="#404239"/>
+<g transform="translate(86 172)"><rect x="0" y="0" width="166" height="76" rx="7" class="panel"/><rect x="11" y="11" width="168" height="76" rx="7" class="panel"/>
+<path d="M26 49h11l4-10 5 25 6-40 6 51 6-40 5 22 6-12 5 5h10l5-11 5 19 6-31 6 42 6-30 6 12h29" stroke="#c2e38e" fill="none" stroke-width="2.4"/></g>
+<path d="M295 215H395m-7-5 7 5-7 5m291-5h100m-7-5 7 5-7 5" class="wire"/><circle class="spark travelA" cx="295" cy="215" r="4"/><circle class="spark travelB" cx="686" cy="215" r="4"/>
+<g transform="translate(454 164)"><rect x="22" width="150" height="83" rx="6" class="panel"/><rect x="9" y="10" width="150" height="83" rx="6" class="panel"/><rect y="21" width="150" height="83" rx="6" class="panel"/><circle cx="30" cy="49" r="9" fill="#b0d375"/><path d="M14 77q16-23 32 0" fill="#b0d375"/><path d="M58 46h66m-66 13h48m-48 14h57" stroke="#d2d5c8" stroke-width="3"/></g>
+<g transform="translate(846 158)"><rect x="24" width="137" height="81" rx="5" class="panel"/><rect x="12" y="14" width="137" height="81" rx="5" class="panel"/><g class="deck"><rect y="28" width="137" height="81" rx="5" class="panel"/><path d="M14 47h36m-36 12h54" stroke="#f1f1e6" stroke-width="3"/><path d="M15 76h44m-44 8h38" stroke="#919987" stroke-width="2"/><path d="M82 91V76m14 15V66m14 25V56" stroke="#b0d375" stroke-width="8"/></g></g>
+<g fill="#f1f0e7" text-anchor="middle" font-size="23" font-weight="bold"><text x="178" y="302">Interviews &amp; sales calls</text><text x="539" y="302">Buyer decision profiles</text><text x="927" y="302">Modular pitch</text></g>
+<g fill="#bcc0b5" text-anchor="middle" font-size="16"><text x="178" y="328">Listen for buying concerns</text><text x="539" y="328">Map the decision each buyer faces</text><text x="927" y="328">Select the sections that fit</text></g>
+<path d="M43 353H1057" stroke="#404239"/><text x="45" y="387" font-size="13" font-weight="bold" letter-spacing="2" fill="#b4da74">SALES PRESENTATION PREP</text>
+<text x="42" y="435" class="display" font-size="43" fill="#e4e4db" textLength="270" lengthAdjust="spacingAndGlyphs">1–2 WEEKS</text>
+<path d="M350 419h91m-13-10 13 10-13 10" stroke="#b4da74" fill="none" stroke-width="2"/>
+<text x="487" y="435" class="display" font-size="48" fill="#b4da74" textLength="344" lengthAdjust="spacingAndGlyphs">ABOUT 3 DAYS</text>
+<path d="M43 459H1057" stroke="#404239"/><g font-size="14"><text x="44" y="488" fill="#d1d2c7">Marja Amim · Strategic Design</text><text x="1057" y="488" text-anchor="end" font-weight="bold" fill="#efefe4">THE STRATEGIC <tspan fill="#b4da74">IDEA</tspan></text></g></svg>
