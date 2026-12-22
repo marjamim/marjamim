@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-labelledby="title desc">
 <title id="title">What if it doesn’t sell?</title>
 <desc id="desc">An AI-simulated retailer challenged Rotina Kraft’s commission-first pitch. The revised pitch explained that shops can start without buying stock and that both partners can check the same sales record at settlement.</desc>
 <defs>
@@ -12,25 +12,10 @@
  @keyframes answer{0%,48%,100%{opacity:.78}62%,90%{opacity:1}}
  @media(prefers-reduced-motion:reduce){.route,.bubble,.answer{animation:none}}
  </style>
-</defs>
-<rect width="1000" height="500" fill="#10110f"/><ellipse cx="684" cy="153" rx="309" ry="153" fill="url(#glow)"/>
-<text x="46" y="42" class="label" fill="#b5dc78">RESELLER RESEARCH  /  ROTINA KRAFT</text>
-<path d="M46 62H954M46 449H954" stroke="#41433a"/>
-<text x="46" y="112" class="label" fill="#c2c4b8">THE ORIGINAL PITCH</text>
-<text x="44" y="159" font-size="31" fill="#f2f2e9">Earn a commission</text><text x="44" y="198" font-size="31" fill="#f2f2e9">on each sale.</text>
-<g class="bubble">
+</defs><style>.focus0{animation:focus 9s linear 0s infinite}.focus1{animation:focus 9s linear -6s infinite}.focus2{animation:focus 9s linear -3s infinite}@keyframes focus{0%,18%,100%{opacity:1}34%,84%{opacity:.65}}@media(prefers-reduced-motion:reduce){.focus0,.focus1,.focus2{animation:none}}</style><rect width="1080" height="1350" fill="#10110f"/><g font-family="Arial,Helvetica,sans-serif" fill="#f2f2e9"><text x="76" y="106" font-size="22" fill="#b4dc74" letter-spacing="2.4" font-weight="700">RESELLER RESEARCH   /   ROTINA KRAFT</text><path d="M76 146H1004" stroke="#42453d" stroke-width="2"/><g class="focus0"><text x="76" y="235" font-size="22" fill="#b4dc74" letter-spacing="2.4" font-weight="700">THE ORIGINAL PITCH</text><text x="72" y="332" font-size="79" font-family="Nimbus Sans Narrow,Arial Narrow,Arial,sans-serif" font-weight="bold">Earn a commission</text><text x="72" y="418" font-size="79" font-family="Nimbus Sans Narrow,Arial Narrow,Arial,sans-serif" font-weight="bold">on each sale.</text></g><g class="focus1"><g transform="translate(-514 383) scale(1.6)"><g >
  <path d="M397 90h539q12 0 12 12v106q0 12-12 12H639l-38 30 6-30H397q-12 0-12-12V102q0-12 12-12Z" fill="#303629" opacity=".8"/>
  <path d="M387 80h539q12 0 12 12v106q0 12-12 12H629l-38 30 6-30H387q-12 0-12-12V92q0-12 12-12Z" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.8"/>
  <text x="401" y="118" class="label" fill="#c5dc9b">THE AI-SIMULATED SHOP OWNER</text>
  <text x="399" y="177" class="display" font-size="52" textLength="505" lengthAdjust="spacingAndGlyphs" fill="#f5f4e9">WHAT IF IT DOESN’T SELL?</text>
 </g>
-<path d="M589 246v15q0 12-12 12H65q-12 0-12 12v12" fill="none" stroke="#404638" stroke-width="2"/>
-<path class="route" pathLength="1" d="M589 246v15q0 12-12 12H65q-12 0-12 12v12" fill="none" stroke="#b4dc74" stroke-width="3"/>
-<g class="answer"><text x="46" y="327" class="label" fill="#b4dc74">THE REVISED PITCH</text>
-<text x="44" y="379" class="display" font-size="39" textLength="397" lengthAdjust="spacingAndGlyphs" fill="#eff1e6">NO UPFRONT STOCK COST</text>
-<text x="46" y="414" font-size="19" fill="#c5c8bd">Put pieces on display without buying them.</text>
-<path d="M483 343v77" stroke="#505748"/>
-<text x="516" y="379" class="display" font-size="39" textLength="415" lengthAdjust="spacingAndGlyphs" fill="#b4dc74">ONE SHARED SALES RECORD</text>
-<text x="518" y="414" font-size="19" fill="#c5c8bd">Both sides see the same sales at settlement.</text></g>
-<text x="46" y="479" font-size="15" fill="#d7d9ce">Marja Amim · Strategic Design</text>
-<text x="954" y="479" text-anchor="end" font-size="15" font-weight="bold" fill="#f3f3e9">THE STRATEGIC <tspan fill="#b4dc74">IDEA</tspan></text></svg>
+</g></g><g class="focus2"><text x="76" y="856" font-size="22" fill="#b4dc74" letter-spacing="2.4" font-weight="700">THE REVISED PITCH</text><text x="72" y="941" font-size="66" font-family="Nimbus Sans Narrow,Arial Narrow,Arial,sans-serif" font-weight="bold">No upfront stock cost</text><text x="76" y="991" font-size="32" fill="#c4c7bc">Put pieces on display without buying them.</text><text x="72" y="1090" font-size="66" font-family="Nimbus Sans Narrow,Arial Narrow,Arial,sans-serif" font-weight="bold">One shared sales record</text><text x="76" y="1140" font-size="32" fill="#c4c7bc">Both sides see the same sales at settlement.</text></g><path d="M76 1214H1004" stroke="#42453d" stroke-width="2"/><g font-size="22" letter-spacing="1.3" fill="#c4c7bc"><text x="76" y="1284">MARJA AMIM</text><text x="943" y="1284" text-anchor="end">THESTRATEGICIDEA.COM</text></g><g transform="translate(965 1258) scale(2.05)"><path fill="#f4f4ee" d="M0 0h8v4H0zM0 6.5h19v4H0z"/><path fill="#aad16b" d="M8 13h11v4.5H8z"/></g></g></svg>
