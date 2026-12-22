@@ -63,17 +63,13 @@ I led two designers on the campaign for UpFlux’s procurement report at the 202
 
 For social, we distilled the campaign into cards that someone could grasp while scrolling. The landing page gave us room to introduce the report and explain why a procurement professional would want to read it. For the event’s LED display, we translated the idea into motion graphics that attendees could follow as they walked past.
 
-![Format study illustrating a social card, a landing page and an animated LED display](https://raw.githubusercontent.com/marjamim/marjamim/main/assets/upflux-procurement-formats.svg)
-
-*Format study illustrating the three deliverables.*
-
 [Read about my approach to adapting a narrative across formats on The Strategic Idea →](https://thestrategicidea.com/blog/the-work-before-the-slide)
 
 ## UpFlux · From interview to research report in two days
 
 At UpFlux, delivering a research report used to take about a workweek. I built custom GPTs to help our team analyze interview material, pull together findings across conversations and draft the report. With those tools in place, **we brought report turnaround down to two days**.
 
-![UpFlux interview reporting workflow and turnaround, from about one workweek to two days](https://raw.githubusercontent.com/marjamim/marjamim/main/assets/upflux-interview-reports.svg)
+![UpFlux interview reporting workflow and turnaround, from about one workweek to two days](https://raw.githubusercontent.com/marjamim/marjamim/main/assets/interview-synthesis-tsi.svg)
 
 [Read about my approach to AI-assisted research in *The Work Before the Slide* →](https://thestrategicidea.com/blog/the-work-before-the-slide)
 
