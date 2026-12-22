@@ -92,3 +92,9 @@ I used dry runs with sample material to test the handoffs before connecting the 
 [![The Strategic Idea editorial artwork](https://thestrategicidea.com/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fog-default.webp%3F2026-09-10T16%253A41%253A48.325Z&w=3840&q=100)](https://thestrategicidea.com/blog/the-work-before-the-slide#ai-changes-the-pace-not-the-responsibility)
 
 [Read about the editorial pilot in *The Work Before the Slide* →](https://thestrategicidea.com/blog/the-work-before-the-slide#ai-changes-the-pace-not-the-responsibility)
+
+## Miniagência to Brandmi · Rebranding our own agency
+
+I contributed to the rebrand that took our agency from Miniagência to Brandmi. This time, the identity we were changing was our own. I had joined Miniagência as a graphic designer and went on to work in art direction and creative team management, eventually becoming Head Designer. I brought that experience on the agency’s design team to the rebrand.
+
+Alongside that work, I led client projects and mentored designers who had started at the agency as interns.
