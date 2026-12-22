@@ -35,7 +35,7 @@ We thought the best reason for a shop to carry our 3D-printed gifts on consignme
 
 The simulated shop owner wanted to know what would happen to unsold stock and whose numbers would count on settlement day. We rewrote the pitch around two things we could show: a shop could start without buying inventory, and both sides could see the same sales record. Those changes gave us a prototype and specific questions to take to real retailers.
 
-[![How the consignment pitch changed from commission per sale to upfront cost and a shared sales record](https://raw.githubusercontent.com/marjamim/marjamim/main/assets/rotina-kraft-reseller-pitch.svg)](https://thestrategicidea.com/blog/the-simulated-retailer)
+[![An AI-simulated retailer asks what happens if an item does not sell. The revised pitch highlights no upfront stock cost and a shared sales record.](https://raw.githubusercontent.com/marjamim/marjamim/main/assets/rotina-kraft-simulated-retailer-tsi.svg)](https://thestrategicidea.com/blog/the-simulated-retailer)
 
 [Read the simulated retailer case study on The Strategic Idea →](https://thestrategicidea.com/blog/the-simulated-retailer)
 
