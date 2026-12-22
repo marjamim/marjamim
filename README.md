@@ -76,3 +76,13 @@ At UpFlux, delivering a research report used to take about a workweek. I built c
 ![UpFlux interview reporting workflow and turnaround, from about one workweek to two days](https://raw.githubusercontent.com/marjamim/marjamim/main/assets/upflux-interview-reports.svg)
 
 [Read about my approach to AI-assisted research in *The Work Before the Slide* →](https://thestrategicidea.com/blog/the-work-before-the-slide)
+
+## UpFlux · Building a modular sales pitch from buyer research
+
+Preparing a sales presentation at UpFlux used to take one to two weeks. We used buyer interviews and recordings of sales calls to map the enterprise buying journey. I led the work to turn that research into buyer decision profiles and a modular pitch.
+
+The profiles helped the sales team identify the decision a buyer faced. The modular deck let them choose and arrange the sections that spoke to that decision. **Presentation prep fell from one to two weeks to about three days.**
+
+![Buyer interviews and recorded sales calls informed decision profiles and reusable pitch sections, reducing presentation prep from one to two weeks to about three days.](https://raw.githubusercontent.com/marjamim/marjamim/main/assets/upflux-modular-pitch.svg)
+
+[Read how buyer research shapes my messaging in *The Work Before the Slide* →](https://thestrategicidea.com/blog/the-work-before-the-slide)
