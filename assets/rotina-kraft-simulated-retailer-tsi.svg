@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-labelledby="title desc">
+<title id="title">What if it doesn’t sell?</title>
+<desc id="desc">An AI-simulated retailer challenged Rotina Kraft’s commission-first pitch. The revised pitch explained that shops can start without buying stock and that both partners can check the same sales record at settlement.</desc>
+<defs>
+ <radialGradient id="glow"><stop stop-color="#414b30"/><stop offset="1" stop-color="#10110f"/></radialGradient>
+ <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#dce5cd" stop-opacity=".30"/><stop offset=".2" stop-color="#373c32" stop-opacity=".85"/><stop offset=".72" stop-color="#171916" stop-opacity=".95"/><stop offset="1" stop-color="#65724f" stop-opacity=".7"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#777f6f"/><stop offset=".28" stop-color="#edf0dd"/><stop offset=".65" stop-color="#575e4e"/><stop offset="1" stop-color="#b6d97a"/></linearGradient>
+ <style>
+ text{font-family:Arial,Helvetica,sans-serif}.label{font-size:14px;font-weight:700;letter-spacing:1.8px}.display{font-family:Impact,'Arial Narrow',sans-serif;font-weight:900}.route{stroke-dasharray:1;stroke-dashoffset:0;animation:trace 8s ease infinite}.bubble{animation:lift 8s ease infinite}.answer{animation:answer 8s ease infinite}
+ @keyframes trace{0%,24%{stroke-dashoffset:1}66%,100%{stroke-dashoffset:0}}
+ @keyframes lift{0%,20%,100%{transform:translateY(3px)}34%,72%{transform:translateY(-3px)}}
+ @keyframes answer{0%,48%,100%{opacity:.78}62%,90%{opacity:1}}
+ @media(prefers-reduced-motion:reduce){.route,.bubble,.answer{animation:none}}
+ </style>
+</defs>
+<rect width="1000" height="500" fill="#10110f"/><ellipse cx="684" cy="153" rx="309" ry="153" fill="url(#glow)"/>
+<text x="46" y="42" class="label" fill="#b5dc78">RESELLER RESEARCH  /  ROTINA KRAFT</text>
+<path d="M46 62H954M46 449H954" stroke="#41433a"/>
+<text x="46" y="112" class="label" fill="#c2c4b8">THE ORIGINAL PITCH</text>
+<text x="44" y="159" font-size="31" fill="#f2f2e9">Earn a commission</text><text x="44" y="198" font-size="31" fill="#f2f2e9">on each sale.</text>
+<g class="bubble">
+ <path d="M397 90h539q12 0 12 12v106q0 12-12 12H639l-38 30 6-30H397q-12 0-12-12V102q0-12 12-12Z" fill="#303629" opacity=".8"/>
+ <path d="M387 80h539q12 0 12 12v106q0 12-12 12H629l-38 30 6-30H387q-12 0-12-12V92q0-12 12-12Z" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.8"/>
+ <text x="401" y="118" class="label" fill="#c5dc9b">THE AI-SIMULATED SHOP OWNER</text>
+ <text x="399" y="177" class="display" font-size="52" textLength="505" lengthAdjust="spacingAndGlyphs" fill="#f5f4e9">WHAT IF IT DOESN’T SELL?</text>
+</g>
+<path d="M589 246v15q0 12-12 12H65q-12 0-12 12v12" fill="none" stroke="#404638" stroke-width="2"/>
+<path class="route" pathLength="1" d="M589 246v15q0 12-12 12H65q-12 0-12 12v12" fill="none" stroke="#b4dc74" stroke-width="3"/>
+<g class="answer"><text x="46" y="327" class="label" fill="#b4dc74">THE REVISED PITCH</text>
+<text x="44" y="379" class="display" font-size="39" textLength="397" lengthAdjust="spacingAndGlyphs" fill="#eff1e6">NO UPFRONT STOCK COST</text>
+<text x="46" y="414" font-size="19" fill="#c5c8bd">Put pieces on display without buying them.</text>
+<path d="M483 343v77" stroke="#505748"/>
+<text x="516" y="379" class="display" font-size="39" textLength="415" lengthAdjust="spacingAndGlyphs" fill="#b4dc74">ONE SHARED SALES RECORD</text>
+<text x="518" y="414" font-size="19" fill="#c5c8bd">Both sides see the same sales at settlement.</text></g>
+<text x="46" y="479" font-size="15" fill="#d7d9ce">Marja Amim · Strategic Design</text>
+<text x="954" y="479" text-anchor="end" font-size="15" font-weight="bold" fill="#f3f3e9">THE STRATEGIC <tspan fill="#b4dc74">IDEA</tspan></text></svg>
