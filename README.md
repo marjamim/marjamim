@@ -95,6 +95,8 @@ I used dry runs with sample material to test the handoffs before connecting the 
 
 ## Miniagência to Brandmi · Rebranding our own agency
 
+![Before and after the rebrand: the blue Miniagência wordmark with its ant, and the black Brandmi wordmark with a pink dot.](https://raw.githubusercontent.com/marjamim/marjamim/main/assets/miniagencia-to-brandmi.png)
+
 I contributed to the rebrand that took our agency from Miniagência to Brandmi. This time, the identity we were changing was our own. I had joined Miniagência as a graphic designer and went on to work in art direction and creative team management, eventually becoming Head Designer. I brought that experience on the agency’s design team to the rebrand.
 
 Alongside that work, I led client projects and mentored designers who had started at the agency as interns.
