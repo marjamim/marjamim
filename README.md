@@ -100,3 +100,7 @@ I used dry runs with sample material to test the handoffs before connecting the 
 I contributed to the rebrand that took our agency from Miniagência to Brandmi. This time, the identity we were changing was our own. I had joined Miniagência as a graphic designer and went on to work in art direction and creative team management, eventually becoming Head Designer. I brought that experience on the agency’s design team to the rebrand.
 
 Alongside that work, I led client projects and mentored designers who had started at the agency as interns.
+
+## 4ED · Teaching visual identity and brand design
+
+From 2017 to 2019, I taught **425 classroom hours** at 4ED. My courses included Visual Identity and Brand Design within the graphic design program. I paired classroom instruction with guided projects, working with students as they applied the concepts to their own design work.
